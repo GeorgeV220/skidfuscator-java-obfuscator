@@ -12,6 +12,10 @@ application {
     mainClass = 'dev.skidfuscator.obfuscator.SkidfuscatorMain'
 }
 
+shadowJar {
+    archiveFileName = 'skidfuscator.jar'
+}
+
 downgradeJar {
     downgradeTo = JavaVersion.VERSION_1_8
 }
