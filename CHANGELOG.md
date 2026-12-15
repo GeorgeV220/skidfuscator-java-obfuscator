@@ -1,3 +1,10 @@
+## [1.0.2](https://github.com/GeorgeV220/skidfuscator-java-obfuscator/compare/v1.0.1...v1.0.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* remove label from the JAR release asset in release config ([4c90abc](https://github.com/GeorgeV220/skidfuscator-java-obfuscator/commit/4c90abc3715d369b5b417b2ea13b992dcc52543f))
+
 ## [1.0.1](https://github.com/GeorgeV220/skidfuscator-java-obfuscator/compare/v1.0.0...v1.0.1) (2026-12-15)
 
 
