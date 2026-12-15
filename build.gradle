@@ -9,7 +9,7 @@ plugins {
 allprojects {
     repositories {
         jcenter()
-        mavenCentral()
+        maven { url 'https://maven-central.storage-download.googleapis.com/maven2/' }
         mavenLocal()
         maven {
             url 'https://repo.cleanroommc.com/releases/'

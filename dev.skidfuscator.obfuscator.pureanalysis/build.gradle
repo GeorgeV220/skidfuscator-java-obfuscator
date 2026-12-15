@@ -5,7 +5,7 @@ plugins {
 group = 'dev.skidfuscator.community'
 
 repositories {
-    mavenCentral()
+    maven { url 'https://maven-central.storage-download.googleapis.com/maven2/' }
     maven { url 'https://jitpack.io' }
     mavenLocal()
 }
