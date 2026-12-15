@@ -25,7 +25,8 @@
       {
         "assets": [
           {
-            "path": "**/build/libs/*.jar"
+            "path": "release-artifacts/**/*.jar",
+            "label": "Skidfuscator JAR"
           }
         ]
       }
