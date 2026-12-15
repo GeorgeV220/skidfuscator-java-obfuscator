@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/GeorgeV220/skidfuscator-java-obfuscator/compare/v1.0.0...v1.0.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* attach built JARs to release via downloaded artifacts ([3230d3b](https://github.com/GeorgeV220/skidfuscator-java-obfuscator/commit/3230d3ba8acf4d740c918948e304d465d6e1cb75))
+
 # 1.0.0 (2026-12-15)
 
 
